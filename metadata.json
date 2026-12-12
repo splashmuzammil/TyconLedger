@@ -1,0 +1,6 @@
+{
+  "name": "TyconLedger",
+  "description": "Remote QuickBooks Online and QuickBooks Desktop bookkeeping, catch-ups, setup, and migrations for growing US and global businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
